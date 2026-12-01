@@ -1,0 +1,6 @@
+[Desktop Entry]
+Name=XPd (Windows XP style)
+Comment=Wayland compositor styled like Windows XP
+Exec=xpd
+Type=Application
+DesktopNames=XPd
